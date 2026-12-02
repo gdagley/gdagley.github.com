@@ -13,12 +13,12 @@
     <a href="index.html" class="text-gray-500 hover:text-gray-300 transition text-sm">&larr; Back</a>
 
     <h1 class="text-4xl font-bold text-white mt-6 mb-2">Privacy Policy</h1>
-    <p class="text-gray-500 mb-10">Last updated: September 23, 2026</p>
+    <p class="text-gray-500 mb-10">Last updated: December 2, 2026</p>
 
     <section class="space-y-8 leading-relaxed">
       <div>
         <h2 class="text-xl font-semibold text-white mb-2">Overview</h2>
-        <p>Getting Dicey is designed with your privacy in mind. The app does not collect or store any personal data. Your settings and dice are stored locally on your device.</p>
+        <p>Getting Dicey is designed with your privacy in mind. Your settings and dice are stored on your device. The app does not collect your name, email or any other personal details, with one exception: on Android, Pro users who turn on Cloud Sync sign in with Google, and Google Play counts that sign-in as collecting an email address. The app does not store or send that email anywhere. Google AdMob, which shows ads to free users, receives your IP address and can infer an approximate location from it.</p>
       </div>
 
       <div>
@@ -26,11 +26,12 @@
         <p>Getting Dicey collects <strong class="text-white">anonymous usage analytics</strong> to help us understand which features are popular and improve the app. Specifically:</p>
         <ul class="list-disc list-inside mt-2 space-y-1">
           <li>We track which actions are used (e.g., rolling dice, changing settings) and basic properties (e.g., die type, dice count)</li>
+          <li>Whether a purchase of Remove Ads, Pro or a tip went through (no payment details)</li>
           <li>No personal information, device identifiers, or IP addresses are stored</li>
           <li>No cookies or advertising identifiers are used</li>
           <li>No account or registration is required</li>
         </ul>
-        <p class="mt-2">Analytics are powered by <a href="https://plausible.io/" class="text-white underline hover:text-gray-300 transition">Plausible</a>, a privacy-focused analytics platform. You can <strong class="text-white">opt out</strong> at any time in <strong class="text-white">Settings &gt; About &gt; Privacy &gt; Anonymous Analytics</strong>.</p>
+        <p class="mt-2">Analytics are powered by <a href="https://plausible.io/" class="text-white underline hover:text-gray-300 transition">Plausible</a>, a privacy-focused analytics platform. You can <strong class="text-white">opt out</strong> at any time in <strong class="text-white">Settings &gt; Privacy &gt; Anonymous Analytics</strong>.</p>
       </div>
 
       <div>
@@ -38,8 +39,10 @@
         <p>Getting Dicey displays <strong class="text-white">banner and interstitial ads</strong> to free users via <a href="https://policies.google.com/privacy" class="text-white underline hover:text-gray-300 transition">Google AdMob</a>. Specifically:</p>
         <ul class="list-disc list-inside mt-2 space-y-1">
           <li>AdMob collects the device advertising identifier (IDFA on iOS if ATT consent is granted, GAID on Android) for ad serving</li>
-          <li>Ad interaction data (impressions, taps) is collected by Google</li>
-          <li>Where the law requires it, such as in the European Economic Area and the United Kingdom, the app shows Google's consent form before any ads load, so you can choose how your data is used for ads. You can change these choices at any time while you see ads, in Settings &gt; About &gt; Privacy &gt; Ad Privacy Choices</li>
+          <li>Your IP address, from which an approximate location is inferred</li>
+          <li>Ad interaction and advertising data (impressions, taps, which ads you have seen) is collected by Google</li>
+          <li>Diagnostics (crash logs and app and SDK performance data)</li>
+          <li>Where the law requires it, such as in the European Economic Area and the United Kingdom, the app shows Google's consent form before any ads load, so you can choose how your data is used for ads. You can change these choices at any time while you see ads, in Settings &gt; Privacy &gt; Ad Privacy Choices</li>
           <li>On iOS, the app then asks for App Tracking Transparency (ATT) permission when it starts, before the advertising identifier is used. If you decline, ads are not personalized. You can change this at any time in your device's Settings</li>
           <li>Users who have purchased Remove Ads or Pro are never asked, because they see no ads</li>
           <li>Ads are removed entirely when you purchase the Remove Ads or Pro upgrade</li>
@@ -53,7 +56,7 @@
         <ul class="list-disc list-inside mt-2 space-y-1">
           <li>The app does not access or store any payment information</li>
           <li>Purchase state (whether you have purchased an upgrade) is stored locally on your device via SharedPreferences</li>
-          <li>Purchase verification is done against store receipts — no data is sent to our servers</li>
+          <li>Purchase verification is done against store receipts. If analytics is on, the app sends an anonymous event to our self-hosted Plausible server when a purchase goes through, with no payment details</li>
         </ul>
       </div>
 
@@ -64,7 +67,7 @@
           <li><strong class="text-white">iOS</strong>: Dice bag data syncs via <a href="https://www.apple.com/legal/privacy/" class="text-white underline hover:text-gray-300 transition">iCloud</a></li>
           <li><strong class="text-white">Android</strong>: Dice bag data syncs via <a href="https://policies.google.com/privacy" class="text-white underline hover:text-gray-300 transition">Google Drive</a>, which requires Google Sign-In authentication</li>
           <li>Data synced includes dice bag configurations (names, dice setups, and timestamps)</li>
-          <li>No data is sent to Getting Dicey servers — sync goes directly to your own iCloud or Google Drive account</li>
+          <li>Your dice bag never goes to a Getting Dicey server — sync goes directly to your own iCloud or Google Drive account</li>
         </ul>
       </div>
 
